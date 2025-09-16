@@ -11,7 +11,7 @@ import { Checkbox } from "./ui/checkbox";
 import { Progress } from "./ui/progress";
 import { useToast } from "../hooks/use-toast";
 import { Toaster } from "./ui/toaster";
-import { ChevronRight, ChevronLeft, ExternalLink, Gift, FileText } from "lucide-react";
+import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from "./ui/dialog";
 import { submitFeedbackForm } from "../utils/mockApi";
 
 const FeedbackForm = () => {
