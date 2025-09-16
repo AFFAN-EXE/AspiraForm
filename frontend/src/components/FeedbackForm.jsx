@@ -546,6 +546,56 @@ const FeedbackForm = () => {
           )}
         </div>
       </div>
+      
+      {/* Success Dialog */}
+      <Dialog open={showSuccessDialog} onOpenChange={setShowSuccessDialog}>
+        <DialogContent className="sm:max-w-md">
+          <DialogHeader>
+            <DialogTitle className="flex items-center gap-2 text-emerald-700">
+              <Gift className="w-6 h-6" />
+              Thank You for Your Feedback!
+            </DialogTitle>
+            <DialogDescription className="space-y-4 pt-4">
+              <p className="text-slate-600">
+                Your form has been successfully submitted. As promised, here are your rewards:
+              </p>
+              
+              <div className="bg-emerald-50 p-4 rounded-lg space-y-3">
+                <div className="flex items-start gap-2">
+                  <span className="bg-emerald-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold flex-shrink-0 mt-0.5">1</span>
+                  <div>
+                    <p className="font-medium text-emerald-800">Access to the Prompting Mastery Kit</p>
+                    <a 
+                      href="http://prompt-play.aspirasys.in" 
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="text-emerald-600 hover:text-emerald-700 underline text-sm inline-flex items-center gap-1"
+                    >
+                      prompt-play.aspirasys.in <ExternalLink className="w-3 h-3" />
+                    </a>
+                  </div>
+                </div>
+                
+                <div className="flex items-start gap-2">
+                  <span className="bg-emerald-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold flex-shrink-0 mt-0.5">2</span>
+                  <div>
+                    <p className="font-medium text-emerald-800 flex items-center gap-1">
+                      <FileText className="w-4 h-4" />
+                      PDF Guide with Recommended AI Tools
+                    </p>
+                    <p className="text-sm text-emerald-700">Check your email for the download link</p>
+                  </div>
+                </div>
+              </div>
+              
+              <p className="text-sm text-slate-500 italic">
+                Please bookmark these links for future reference!
+              </p>
+            </DialogDescription>
+          </DialogHeader>
+        </DialogContent>
+      </Dialog>
+      
       <Toaster />
     </div>
   );
