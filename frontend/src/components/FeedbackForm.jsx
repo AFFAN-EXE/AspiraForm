@@ -46,7 +46,8 @@ const FeedbackForm = () => {
     workshopPreference: "",
     topicInterests: [],
     otherTopic: "",
-    additionalComments: ""
+    additionalComments: "",
+    courseInterest: ""
   });
 
   const steps = [
