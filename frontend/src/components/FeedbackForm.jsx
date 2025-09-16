@@ -12,6 +12,7 @@ import { Progress } from "./ui/progress";
 import { useToast } from "../hooks/use-toast";
 import { Toaster } from "./ui/toaster";
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from "./ui/dialog";
+import { ChevronRight, ChevronLeft, ExternalLink, Gift, FileText } from "lucide-react";
 import { submitFeedbackForm } from "../utils/mockApi";
 
 const FeedbackForm = () => {
