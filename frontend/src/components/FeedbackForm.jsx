@@ -148,6 +148,13 @@ const FeedbackForm = () => {
           </a>
         </p>
         
+        <div className="bg-slate-100 rounded-lg p-4 max-w-2xl mx-auto">
+          <h4 className="font-semibold text-slate-800 mb-2">Our Address:</h4>
+          <p className="text-slate-600">
+            10/1 Anaikar Complex, MVB Street, Periyamet, Chennai – 600003
+          </p>
+        </div>
+        
         <Card className="border-2 border-amber-200 bg-gradient-to-r from-amber-50 to-orange-50 max-w-3xl mx-auto">
           <CardContent className="pt-6">
             <div className="text-center space-y-3">
