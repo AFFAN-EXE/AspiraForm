@@ -159,10 +159,12 @@ const FeedbackForm = () => {
                 <p className="text-amber-700 flex items-center justify-center gap-2">
                   <span className="bg-emerald-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">1</span>
                   Access to the Prompting Mastery Kit → 
-                  <a href="http://prompt-play.aspirasys.in" target="_blank" rel="noopener noreferrer" 
-                  className="text-emerald-600 hover:text-emerald-700 font-medium underline">
-                    prompt-play.aspirasys.in
-                  </a>
+                  <span className="relative inline-block">
+                    <span className="text-gray-400">example-learning-platform.com</span>
+                    <div className="absolute inset-0 backdrop-blur-sm bg-white/30 rounded flex items-center justify-center">
+                      <span className="text-xs text-gray-600 bg-white/80 px-2 py-1 rounded">🔒 Complete form to unlock</span>
+                    </div>
+                  </span>
                 </p>
                 <p className="text-amber-700 flex items-center justify-center gap-2">
                   <span className="bg-emerald-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">2</span>
