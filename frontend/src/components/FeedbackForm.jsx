@@ -457,6 +457,22 @@ const FeedbackForm = () => {
           rows={4}
         />
       </div>
+      
+      <div>
+        <Label className="text-base font-medium">Are you interested to join the course? *</Label>
+        <RadioGroup
+          value={formData.courseInterest}
+          onValueChange={(value) => handleInputChange("courseInterest", value)}
+          className="flex gap-6 mt-3"
+        >
+          {["1 month", "4 month", "6 month"].map((duration) => (
+            <div key={duration} className="flex items-center space-x-2">
+              <RadioGroupItem value={duration} id={`course-${duration}`} />
+              <Label htmlFor={`course-${duration}`} className="cursor-pointer">{duration}</Label>
+            </div>
+          ))}
+        </RadioGroup>
+      </div>
     </div>
   );
 
