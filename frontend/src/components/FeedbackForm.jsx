@@ -89,9 +89,10 @@ const FeedbackForm = () => {
     setIsSubmitting(true);
     try {
       await submitFeedbackForm(formData);
+      setShowSuccessDialog(true);
       toast({
         title: "Form Submitted Successfully!",
-        description: "Thank you for your feedback. Check your email for the Prompting Mastery Kit access.",
+        description: "Thank you for your feedback. Check the popup for your rewards!",
       });
     } catch (error) {
       toast({
